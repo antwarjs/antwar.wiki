@@ -1,4 +1,4 @@
-# [Antwar] Design
+# Antwar Design
 
 In this document I'll go through a possible design/features for Antwar based on my personal needs. My goal is to port [my blog](http://nixtu.info/) (~200 posts) to run on top of Antwar. The plan is to host it on top of `gh-pages`. I'll want to reach feature parity with the current solution and then improve on that.
 

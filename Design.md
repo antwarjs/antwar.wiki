@@ -83,7 +83,11 @@ module.exports = {
         // the tag plugin would operate based on posts tags metadata + provide a data source that can be used for routing
         // ie. it would shape ['foo', 'bar'] into [{name: 'foo', url: '...', posts: [...]}, {name: 'bar', url: '...', posts: [...]}]
         // you can see url shaping function below
-        'antwar-tags': {},
+        'antwar-tags': {
+            route: function(meta) {
+                // return path to tag
+            }
+        },
         // there could be an image plugin to deal with thumbnail generation
         'antwar-images': {}, // is this actually needed here? push to higher level?
         'antwar-popular-posts': { // https://www.npmjs.com/package/ga-server
@@ -99,7 +103,6 @@ module.exports = {
     // routing - a theme may define something but it makes sense to be able to override it
     routes: {
         post: function(meta) {...}, // examples below
-        tag: function(meta) {}, // custom route required by antwar-tags (could be pushed to plugin config itself)
     }
 };
 ```

@@ -9,7 +9,7 @@ module.exports = {
   },
   theme: {
     name: 'antwar-default-theme', // which theme to load, matches to NPM name
-    anvigation: [ // navigation used by theme
+    navigation: [ // navigation used by theme
       {title: 'Home', path: '/'},
       {title: 'Blog', path: '/blog'},
       {title: 'Getting started', path: '/getting-started'}

@@ -3,6 +3,7 @@ The whole system operates using a simple JavaScript based configuration as below
 ```javascript
 module.exports = {
   output: 'build', // where to output build, defaults to `build`
+  siteName: 'Antwar', // The name of the site. Will be used for example in the page title.
   deploy: {
     branch: 'master', // defaults to gh-pages, see https://www.npmjs.com/package/gh-pages for more
   },

@@ -3,16 +3,32 @@ The whole system operates using a simple JavaScript based configuration as below
 ```javascript
 module.exports = {
   configuration: {
-    port: 3000, // where to serve static/development server, defaults to 3000
-    console: console, // override default console for different logging here if you want
-    output: 'build', // where to output build, defaults to `build`
-    siteName: 'Antwar', // The name of the site. Will be used for example in the page title.
+    // where to serve static/development server, defaults to 3000
+    port: 3000,
+
+    // override default console for different logging here if you want
+    console: console,
+
+    // where to output build, defaults to `build`
+    output: 'build',
+ 
+   // which npm package to use as a project boilerplate on `antwar -i`, defaults to 'antwar-boilerplate'    
+    boilerplate: 'antwar-boilerplate',
+ 
+    // The name of the site. Will be used for example in the page title.
+    siteName: 'Antwar',
+
+    // deployment options, see https://www.npmjs.com/package/gh-pages for more
     deploy: {
-      branch: 'master', // defaults to gh-pages, see https://www.npmjs.com/package/gh-pages for more
+      // defaults to gh-pages
+      branch: 'gh-pages',
     },
     theme: {
-      name: 'antwar-default-theme', // which theme to load, matches to NPM name
-      navigation: [ // navigation used by theme
+      // which theme to load, matches to NPM name
+      name: 'antwar-default-theme',
+
+      // site navigation
+      navigation: [
         {title: 'Home', path: '/'},
         {title: 'Blog', path: '/blog'},
         {title: 'Getting started', path: '/getting-started'}

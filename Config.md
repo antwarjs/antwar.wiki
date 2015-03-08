@@ -3,6 +3,7 @@ The whole system operates using a simple JavaScript based configuration as below
 ```javascript
 module.exports = {
   configuration: {
+    port: 3000, // where to serve static/development server, defaults to 3000
     console: console, // override default console for different logging here if you want
     output: 'build', // where to output build, defaults to `build`
     siteName: 'Antwar', // The name of the site. Will be used for example in the page title.

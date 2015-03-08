@@ -44,3 +44,12 @@ Get the post for a specific path
 
 - **getPageTitle()**   
 Get the title of the current page
+
+### MdHelper
+Exposes functions to parse Markdown files.
+
+- **render(content)**   
+Returns the rendered html of a .md file
+
+- **parse(content)**   
+Returns the parsed content of a .md file as a json object.

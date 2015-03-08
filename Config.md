@@ -36,7 +36,8 @@ module.exports = {
         {title: 'Blog', path: '/blog'},
         {title: 'Getting started', path: '/getting-started'}
       ],
-    customStyles: 'specific.scss' //Site specific styles, relative to the styles/ folder
+      //Site specific styles, relative to the styles/ directory
+      customStyles: 'specific.scss',
     }
   }
 };

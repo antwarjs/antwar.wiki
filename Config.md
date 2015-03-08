@@ -18,6 +18,9 @@ module.exports = {
     // The name of the site. Will be used for example in the page title.
     name: 'Antwar',
 
+    // The author of the site. Can be used be themes and plugins.
+    author: 'Antwar',
+
     // deployment options, see https://www.npmjs.com/package/gh-pages for more
     deploy: {
       // defaults to gh-pages

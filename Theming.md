@@ -21,3 +21,26 @@ A theme can contain any files, but there are a few that antwar core looks for.
 
 - **themeFunctions(.js/.coffee)**   
 Functions that hook into component generation. For example if you want to control how url:s are generated or how the content is parsed before it's passed to the components. (Full docs on these functions coming soon).
+
+
+## Antwar theming helpers
+Antwar exposes a few files through which the theme can access and manipulate the site content.
+
+### PathsMixin
+The PathsMixin has methods for getting posts and pages. `require('antwar-core/PathsMixin')` includes the mixin.
+
+These functions are provided by PathsMixin
+- **getAllPosts()**   
+Get all the posts the site.
+
+- **getAllPages()**   
+Get all the pages the site.
+
+- **getPost()**   
+Get the post for the current path
+
+- **getPostForPath(path)**   
+Get the post for a specific path
+
+- **getPageTitle()**   
+Get the title of the current page

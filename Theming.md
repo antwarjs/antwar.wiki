@@ -19,7 +19,7 @@ The landing page for your blog. Usually lists all (or recent) blog posts.
 
 A theme can contain any files, but there are a few that antwar core looks for.
 
-- **themeFunctions(.js/.coffee)**   
+- **functions(.js/.coffee)**   
 Functions that hook into component generation. For example if you want to control how url:s are generated or how the content is parsed before it's passed to the components. (Full docs on these functions coming soon).
 
 
@@ -53,3 +53,20 @@ Returns the rendered html of a .md file
 
 - **parse(content)**   
 Returns the parsed content of a .md file as a json object.
+
+
+## Processing hooks
+Antwar core provides some hooks into the post processing. Define functions in the file functions(.js/.coffee).
+
+- **preProcessPosts(posts)**   
+Called before posts are processed by antwar. Has to return an object with the same structure as the input.
+
+- **postProcessPosts(posts)**   
+Called after posts are processed by antwar. Has to return an object with the same structure as the input.
+
+- **url(post)**   
+Called during processing of a post. Has to return a string.
+
+- **date(post)**   
+Called during processing of a post. Has to return a string.
+

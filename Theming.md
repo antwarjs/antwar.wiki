@@ -65,8 +65,11 @@ Called before posts are processed by antwar. Has to return an object with the sa
 Called after posts are processed by antwar. Has to return an object with the same structure as the input.
 
 - **url(post)**   
-Called during processing of a post. Has to return a string.
+Sets the url of the post. Has to return a string.
 
 - **date(post)**   
-Called during processing of a post. Has to return a string.
+Sets the date feild of the post. Has to return a string.
+
+- **preview(post)**   
+Sets the preview of the post. Has to return a string.
 

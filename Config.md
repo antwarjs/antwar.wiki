@@ -21,6 +21,12 @@ module.exports = {
     // The author of the site. Can be used be themes and plugins.
     author: 'Antwar',
 
+    // Functions called by antwar core.
+    functions: {
+      // See theme docs for documentation on which functions are available
+    },
+
+
     // deployment options, see https://www.npmjs.com/package/gh-pages for more
     deploy: {
       // defaults to gh-pages

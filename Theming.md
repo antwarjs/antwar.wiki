@@ -64,12 +64,12 @@ Called before posts are processed by antwar. Has to return an object with the sa
 - **postProcessPosts(posts)**   
 Called after posts are processed by antwar. Has to return an object with the same structure as the input.
 
-- **url(post)**   
-Sets the url of the post. Has to return a string.
+- **url(file, fileName)**   
+Sets the url of the post. Has to return a string that is unique for each post.
 
-- **date(post)**   
-Sets the date feild of the post. Has to return a string.
+- **date(file, fileName)**   
+Sets the date field of the post. Has to return a string.
 
-- **preview(post)**   
+- **preview(file, fileName)**   
 Sets the preview of the post. Has to return a string.
 

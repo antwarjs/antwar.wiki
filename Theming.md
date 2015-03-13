@@ -20,7 +20,7 @@ The landing page for your blog. Usually lists all (or recent) blog posts.
 A theme can contain any files, but there are a few that antwar core looks for.
 
 - **functions(.js/.coffee)**   
-Functions that hook into component generation. For example if you want to control how url:s are generated or how the content is parsed before it's passed to the components. (Full docs on these functions coming soon).
+Functions that hook into component generation. For example if you want to control how url:s are generated or how the content is parsed before it's passed to the components. (Full docs on these functions further down in this document).
 
 
 ## Antwar theming helpers

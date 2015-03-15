@@ -19,7 +19,10 @@ module.exports = {
     name: 'Antwar',
 
     // The author of the site. Can be used be themes and plugins.
-    author: 'Antwar',
+    author: {
+      name: 'Antwar',
+      email: 'antwar@antwar.com'
+    },
 
     // Functions called by antwar core.
     functions: {

@@ -64,6 +64,9 @@ Called before posts are processed by antwar. Has to return an object with the sa
 - **postProcessPosts(posts)**   
 Called after posts are processed by antwar. Has to return an object with the same structure as the input.
 
+- **postProcessPages(pages)**   
+Called after page are processed by antwar. Has to return an object with the same structure as the input.
+
 - **url(file, fileName)**   
 Sets the url of the post. Has to return a string that is unique for each post.
 

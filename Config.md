@@ -18,7 +18,7 @@ module.exports = {
     // The name of the site. Will be used for example in the page title.
     name: 'Antwar',
 
-    // The author of the site. Can be used be themes and plugins.
+    // The author of the site. Can be used by themes and plugins.
     author: {
       name: 'Antwar',
       email: 'antwar@antwar.com'

@@ -17,6 +17,9 @@ module.exports = {
   // The name of the site. Will be used for example in the page title.
   name: 'Antwar',
 
+  // The base route for blog posts. 
+  blogRoot: 'blog',
+
   // The author of the site. Can be used by themes and plugins.
   author: {
     name: 'Antwar',

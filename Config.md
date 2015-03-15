@@ -28,7 +28,10 @@ module.exports = {
     functions: {
       // See theme docs for documentation on which functions are available
     },
-
+    plugins: [
+      // Plugins that antwar should use
+    ],
+    
 
     // deployment options, see https://www.npmjs.com/package/gh-pages for more
     deploy: {

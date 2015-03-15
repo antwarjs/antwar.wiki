@@ -28,6 +28,7 @@ module.exports = {
     functions: {
       // See theme docs for documentation on which functions are available
     },
+
     plugins: [
       // Plugins that antwar should use
     ],

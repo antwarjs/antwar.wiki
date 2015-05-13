@@ -19,8 +19,6 @@ module.exports = {
 
   // The base route for blog posts. 
   blogRoot: 'blog',
-  blogPosts: 'posts', // WIP
-  blogDrafts: 'drafts', // WIP
 
   // The author of the site. Can be used by themes and plugins.
   author: {
